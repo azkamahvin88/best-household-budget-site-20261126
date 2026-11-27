@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget</title>
+<meta name="description" content="HomeLedger: the Marlowe family's household budget — envelopes, transactions, savings goals and reports, all working, all offline.">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/dashboard"><span class="brand-mark">H</span> HomeLedger</a>
+  <nav class="main-nav" aria-label="Sections">
+    <a href="#/dashboard" data-route="/dashboard">Dashboard</a>
+    <a href="#/budget" data-route="/budget">Budget</a>
+    <a href="#/transactions" data-route="/transactions">Transactions</a>
+    <a href="#/goals" data-route="/goals">Goals</a>
+    <a href="#/reports" data-route="/reports">Reports</a>
+  </nav>
+  <span class="household-tag">The Marlowe Family · Nov 2026</span>
+</header>
+
+<main id="app" aria-live="polite"></main>
+
+<footer class="page-footer">
+  <p><strong>HomeLedger</strong> — the Marlowe family's household budget book. A fictional household with real, consistent figures: salary $4,850 a month plus freelance work, eight envelopes totalling $3,630, and three savings goals.</p>
+  <p>Everything runs in your browser with no network requests. Changes you make are kept on this device. <a href="#" id="reset-demo">Reset demo data</a></p>
+</footer>
+
+<nav class="mobile-nav" aria-label="Sections">
+  <a href="#/dashboard" data-route="/dashboard">Dashboard</a>
+  <a href="#/budget" data-route="/budget">Budget</a>
+  <a href="#/transactions" data-route="/transactions">Ledger</a>
+  <a href="#/goals" data-route="/goals">Goals</a>
+  <a href="#/reports" data-route="/reports">Reports</a>
+</nav>
+</body>
+</html>
